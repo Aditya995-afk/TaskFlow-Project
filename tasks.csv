@@ -1,0 +1,9 @@
+task_id,title,description,category,priority,due_date,status,created_at,completed_at
+A1001,Revise Python functions,Practice functions and modules,Study,High,2026-12-12,Completed,2026-12-01,2026-12-09
+A1002,Complete mathematics worksheet,Solve practice problems,Study,Medium,2026-12-14,Completed,2026-12-02,2026-12-10
+A1003,Update project README,Document setup and features,Work,Low,2026-12-15,Completed,2026-12-03,2026-12-08
+A1004,Play chess practice,Solve tactical puzzles,Personal,Medium,2026-12-13,Pending,2026-12-04,
+A1005,Review Python loops,Practice while and for loops,Study,High,2026-12-10,Completed,2026-12-05,2026-12-10
+A1006,Organize study schedule,Plan weekly study sessions,Personal,Low,2026-12-16,Pending,2026-12-06,
+A1007,Prepare capstone demo,Test task manager and charts,Work,High,2026-12-17,Completed,2026-12-07,2026-12-10
+A1008,Take a short walk,Daily activity,Health,Low,2026-12-11,Pending,2026-12-08,
